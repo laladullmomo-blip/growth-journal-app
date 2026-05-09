@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 82" role="img" aria-label="爱心贴纸">
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 0h14v14H0z" fill="#f59b7e"/>
+      <path d="M0 0h7v7H0zm7 7h7v7H7z" fill="#ffd5c2"/>
+    </pattern>
+    <filter id="h" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#8b5d23" flood-opacity=".16"/></filter>
+  </defs>
+  <path d="M45 76C12 52 5 34 14 18 23 3 39 7 45 21 51 7 67 3 76 18c9 16 2 34-31 58Z" fill="#fff7e8" stroke="#fff7e8" stroke-width="10" filter="url(#h)"/>
+  <path d="M45 76C12 52 5 34 14 18 23 3 39 7 45 21 51 7 67 3 76 18c9 16 2 34-31 58Z" fill="url(#grid)" stroke="#e98063" stroke-width="3"/>
+</svg>

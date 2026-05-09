@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" role="img" aria-label="星星贴纸">
+  <defs><filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#8b5d23" flood-opacity=".18"/></filter></defs>
+  <path d="M45 5l10 26 28 2-22 18 8 27-24-15-24 15 8-27L7 33l28-2L45 5Z" fill="#fff5cc" stroke="#f5b837" stroke-width="9" stroke-linejoin="round" filter="url(#s)"/>
+  <path d="M45 18l7 18 19 1-15 13 5 19-16-10-16 10 5-19-15-13 19-1 7-18Z" fill="#ffd45f"/>
+</svg>

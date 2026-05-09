@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="小熊贴纸">
+  <defs>
+    <filter id="b" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#7d542a" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <circle cx="70" cy="72" r="65" fill="#fff7e3"/>
+  <g filter="url(#b)">
+    <circle cx="35" cy="42" r="21" fill="#b77835"/>
+    <circle cx="105" cy="42" r="21" fill="#b77835"/>
+    <circle cx="70" cy="74" r="48" fill="#c78a42"/>
+    <circle cx="52" cy="69" r="6" fill="#3e2a20"/>
+    <circle cx="88" cy="69" r="6" fill="#3e2a20"/>
+    <ellipse cx="70" cy="88" rx="25" ry="21" fill="#fff0cf"/>
+    <circle cx="70" cy="80" r="6" fill="#3e2a20"/>
+    <path d="M58 95c8 7 16 7 24 0" fill="none" stroke="#6b4029" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M29 119c21 14 62 15 86 0" fill="none" stroke="#f0c36d" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+</svg>

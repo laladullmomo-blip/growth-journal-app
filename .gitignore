@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Android toolchains, caches, signing workspace, and build outputs
+.android-build/
+android-beta-build/
+*.apk
+*.aab
+*.idsig
+
+# Dependency/build caches
+node_modules/
+.cache/
+dist/
+build/
+tmp/
+*.log
+
+# Local visual QA screenshots
+growth-app-*.png
+
+# Raw extracted design packs. The app uses the cleaned/cropped assets instead.
+assets/home-v2/
+assets/user-stickers/growth_app_sticker_assets/
+assets/ui-extra/growth_app_ui_extra_assets/

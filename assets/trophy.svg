@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" role="img" aria-label="奖杯贴纸">
+  <defs>
+    <filter id="t" x="-25%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#87561c" flood-opacity=".24"/>
+    </filter>
+    <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffe779"/>
+      <stop offset=".52" stop-color="#ffbd24"/>
+      <stop offset="1" stop-color="#d88a0a"/>
+    </linearGradient>
+  </defs>
+  <path d="M23 34c-7 35 8 59 36 63M137 34c7 35-8 59-36 63" fill="none" stroke="#d58a12" stroke-width="12" stroke-linecap="round"/>
+  <g filter="url(#t)">
+    <path d="M46 20h68v40c0 29-15 48-34 48S46 89 46 60V20Z" fill="url(#gold)" stroke="#a86b13" stroke-width="4"/>
+    <path d="M67 102h26v22H67z" fill="#d98b0c" stroke="#a86b13" stroke-width="4"/>
+    <path d="M44 123h72c8 0 15 7 15 15v4H29v-4c0-8 7-15 15-15Z" fill="#efad2c" stroke="#a86b13" stroke-width="4"/>
+    <path d="M80 34l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3 9-18Z" fill="#fff5b9" stroke="#c57d12" stroke-width="3"/>
+  </g>
+  <path d="M20 16c5-7 13-7 18 0M128 17c6-8 15-8 21 0" fill="none" stroke="#fff3c3" stroke-width="7" stroke-linecap="round"/>
+</svg>
